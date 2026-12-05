@@ -197,9 +197,6 @@ main td, main th { padding: 14px 16px; }
 
                 {{-- Navigasi Menu --}}
                 <nav class="hidden md:flex items-center gap-1 text-sm font-medium">
-                    <a href="{{ url('/') }}" class="px-3 py-2 rounded-lg text-slate-100 hover:text-white hover:bg-white/10 transition">
-                        Beranda
-                    </a>
                     <a href="{{ route('pelanggan.index') }}" class="px-3 py-2 rounded-lg text-slate-100 hover:text-white hover:bg-white/10 transition">
                         Data Pelanggan
                     </a>
@@ -212,6 +209,14 @@ main td, main th { padding: 14px 16px; }
                     <a href="{{ route('laporan.index') }}" class="px-4 py-2 rounded-xl bg-white/15 text-white font-semibold border border-white/20 shadow-none">
                         Laporan Keuangan
                     </a>
+                    <form action="{{ route('logout') }}" method="POST" class="inline ms-2">
+                        @csrf
+                        <button 
+                            type="submit" 
+                            class="px-3 py-1 text-[0.8rem] font-medium text-white border border-white rounded hover:bg-white hover:text-gray-900 transition-colors cursor-pointer">
+                            Logout
+                        </button>
+                    </form>
                 </nav>
             </div>
         </div>

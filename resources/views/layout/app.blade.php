@@ -85,9 +85,6 @@
 
                 {{-- Navigasi Desktop --}}
                 <nav class="d-none d-md-flex align-items-center gap-1">
-                    <a href="{{ url('/') }}" class="cw-nav-link {{ request()->is('/') ? 'active' : '' }}">
-                        Beranda
-                    </a>
                     <a href="{{ route('pelanggan.index') }}" class="cw-nav-link {{ request()->routeIs('pelanggan.*') ? 'active' : '' }}">
                         Daftar Pelanggan
                     </a>
@@ -100,6 +97,12 @@
                     <a href="{{ route('laporan.index') }}" class="cw-nav-link {{ request()->routeIs('laporan.*') ? 'active' : '' }}">
                         Laporan Keuangan
                     </a>
+                    <form action="{{ route('logout') }}" method="POST" class="d-inline ms-2">
+                        @csrf
+                        <button type="submit" class="btn btn-sm btn-outline-light px-3" style="font-size: 0.8rem;">
+                            Logout
+                        </button>
+                    </form>
                 </nav>
             </div>
         </div>
