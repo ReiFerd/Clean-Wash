@@ -146,6 +146,18 @@
                         </div>
 
                         <div class="mb-3 bukti-transfer d-none">
+                            <div class="p-3 mb-3 text-center bg-light border rounded">
+                                <p class="fw-semibold mb-2">Scan Kode QRIS Berikut untuk Pembayaran</p>
+                                <img src="{{ asset('images/qris.jpg') }}"
+                                     alt="QRIS CleanWash"
+                                     class="img-fluid rounded border bg-white p-2"
+                                     style="max-width: 220px;">
+                                <div class="mt-2">
+                                    <small class="text-muted d-block">a.n. CleanWash - Rafa Laundry</small>
+                                    <small class="text-muted">Silakan transfer sesuai total tagihan, lalu unggah bukti pembayaran di bawah ini.</small>
+                                </div>
+                            </div>
+
                             <label class="form-label fw-semibold">Upload Bukti Transfer</label>
                             <input type="file"
                                    name="bukti_pembayaran"
