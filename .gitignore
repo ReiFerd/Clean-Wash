@@ -25,3 +25,7 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Backup file Clean-Wash
+*.blade.php.backup
+backup-*/
