@@ -21,7 +21,7 @@ class CekRole
             if (!$adminValid) {
                 // Jika yang login ternyata pelanggan, arahkan ke halaman pelanggan
                 if (session('role') === 'pelanggan' && session('pelanggan_id')) {
-                    return redirect()->route('pelanggan.status');
+                    return redirect()->route('pelanggan.home');
                 }
 
                 $request->session()->invalidate();
