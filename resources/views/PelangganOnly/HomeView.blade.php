@@ -4,11 +4,11 @@
 <div class="container py-4">
 
     <div class="p-4 p-md-5 rounded-4 mb-4 text-white"
-         style="background: linear-gradient(120deg, #0d6efd, #164b9b);">
+         style="background: linear-gradient(120deg, #0b2545, #174a7e);">
         <h2 class="fw-bold">Selamat Datang, {{ $pelanggan->nama_pelanggan }}!</h2>
         <p>Selamat datang di Clean-Wash. Nikmati layanan laundry yang mudah dan praktis.</p>
         <a href="{{ route('pelanggan.pemesanan.create') }}"
-           class="btn btn-light text-primary fw-bold px-4">
+           class="btn btn-light text-dark fw-bold px-4">
             Pesan Laundry Sekarang
         </a>
     </div>

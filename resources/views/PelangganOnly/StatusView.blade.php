@@ -14,7 +14,7 @@
 
     <div class="card-body">
         @if(!$transaksi)
-            <div class="alert alert-info mb-0">
+            <div class="alert cw-info-alert mb-0">
                 Halo <strong>{{ $pelanggan->nama_pelanggan ?? session('nama') }}</strong>, Anda belum memiliki transaksi laundry saat ini.
             </div>
         @else
@@ -41,7 +41,7 @@
                         </tr>
                         <tr>
                             <th class="bg-light">Status Saat Ini</th>
-                            <td><span class="badge bg-primary">{{ $transaksi->status_laundry }}</span></td>
+                            <td><span class="badge cw-bg-dark">{{ $transaksi->status_laundry }}</span></td>
                         </tr>
                         <tr>
                             <th class="bg-light">Metode Pengambilan</th>
@@ -63,13 +63,13 @@
                                 $isPassedOrActive = $item['selesai'];
                                 $isActive = !empty($item['aktif']);
                             @endphp
-                            <li class="list-group-item d-flex justify-content-between align-items-center {{ $isActive ? 'border-primary bg-primary bg-opacity-10' : '' }}">
+                            <li class="list-group-item d-flex justify-content-between align-items-center {{ $isActive ? 'cw-active-step' : '' }}">
                                 <div>
                                     <span class="{{ $isPassedOrActive ? 'fw-bold text-dark' : 'text-muted' }}">
                                         {{ $item['status'] }}
                                     </span>
                                     @if($isActive)
-                                        <span class="badge bg-primary ms-2">Status Aktif</span>
+                                        <span class="badge cw-bg-dark ms-2">Status Aktif</span>
                                     @endif
                                     <div class="small {{ $isPassedOrActive ? 'text-secondary' : 'text-muted' }}">
                                         Waktu: {{ $item['waktu'] }}

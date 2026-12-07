@@ -47,7 +47,7 @@
                                         </span>
                                     </td>
                                     <td>
-                                        <span class="badge bg-primary-subtle text-primary border border-primary-subtle">
+                                        <span class="badge cw-bg-dark text-white border border-dark">
                                             {{ $layananNames ?: '-' }}
                                         </span>
                                     </td>

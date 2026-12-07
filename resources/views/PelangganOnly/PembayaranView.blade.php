@@ -48,7 +48,7 @@
 
             $statusClass = [
                 'belum_dibayar' => 'bg-warning text-dark',
-                'menunggu_verifikasi' => 'bg-info text-dark',
+                'menunggu_verifikasi' => 'cw-bg-dark text-white',
                 'sudah_dibayar' => 'bg-success',
                 'ditolak' => 'bg-danger',
             ];
@@ -166,7 +166,7 @@
                             <small class="text-muted">Format JPG, JPEG, atau PNG. Maksimal 2 MB.</small>
                         </div>
 
-                        <button type="submit" class="btn btn-primary">
+                        <button type="submit" class="btn cw-btn-primary">
                             Kirim Konfirmasi Pembayaran
                         </button>
                     </form>
@@ -192,7 +192,7 @@
     }
 
     .cw-card .card-header {
-        background: linear-gradient(135deg, #0d6efd, #0b5ed7);
+        background: linear-gradient(135deg, #0b2545, #174a7e);
         color: #fff;
         padding: 1rem 1.25rem;
         border-bottom: none;
@@ -200,7 +200,7 @@
 
     .total-box {
         background-color: #f8faff;
-        border: 1px dashed #86b7fe;
+        border: 1px dashed #0b2545;
         border-radius: 10px;
         padding: 1rem 1.25rem;
     }
@@ -208,7 +208,7 @@
     .total-angka {
         font-size: 1.35rem;
         font-weight: 700;
-        color: #0d6efd;
+        color: #0b2545;
     }
 </style>
 

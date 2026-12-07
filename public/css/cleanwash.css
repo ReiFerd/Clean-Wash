@@ -20,3 +20,41 @@ body { background: var(--cw-soft); font-family: 'Segoe UI', system-ui, sans-seri
 /* Kotak total biaya pada form pemesanan */
 .total-box { background: #fff7e0; border: 2px dashed #ffc107; border-radius: 12px; padding: 14px 18px; }
 .total-box .total-angka { font-size: 1.7rem; font-weight: 700; color: #b26a00; }
+
+/* ===== TEMA BIRU TUA HALAMAN PELANGGAN ===== */
+.cw-btn-primary {
+    background-color: #0b2545 !important;
+    border-color: #0b2545 !important;
+    color: #fff !important;
+}
+
+.cw-btn-primary:hover {
+    background-color: #174a7e !important;
+    border-color: #174a7e !important;
+    color: #fff !important;
+}
+
+.cw-text-dark {
+    color: #0b2545 !important;
+}
+
+.cw-bg-dark {
+    background-color: #0b2545 !important;
+    color: #fff !important;
+}
+
+.cw-border-dark {
+    border-color: #0b2545 !important;
+}
+
+.cw-active-step {
+    background-color: rgba(11, 37, 69, .10) !important;
+    border-color: #0b2545 !important;
+}
+
+.cw-info-alert {
+    background-color: #eef4ff !important;
+    border: 1px solid #0b2545 !important;
+    color: #0b2545 !important;
+}
+/* ===== AKHIR TEMA PELANGGAN ===== */

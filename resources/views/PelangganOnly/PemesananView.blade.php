@@ -10,7 +10,7 @@
         overflow: hidden;
     }
     .cw-card .card-header {
-        background: linear-gradient(135deg, #0d6efd, #0b5ed7);
+        background: linear-gradient(135deg, #0b2545, #174a7e);
         color: #fff;
         padding: 1rem 1.25rem;
         border-bottom: none;
@@ -23,21 +23,21 @@
     }
     .total-box {
         background-color: #f8faff;
-        border: 1px dashed #86b7fe;
+        border: 1px dashed #0b2545;
         border-radius: 10px;
         padding: 1rem 1.25rem;
     }
     .total-angka {
         font-size: 1.35rem;
         font-weight: 700;
-        color: #0d6efd;
+        color: #0b2545;
     }
 </style>
 
 <div class="card cw-card">
     <div class="card-header d-flex justify-content-between align-items-center">
         <h5 class="mb-0 fw-bold">Buat Pesanan Laundry</h5>
-        <a href="{{ route('pelanggan.status') }}" class="btn btn-light btn-sm text-primary fw-semibold">Lihat Status Pesanan</a>
+        <a href="{{ route('pelanggan.status') }}" class="btn btn-light btn-sm cw-text-dark fw-semibold">Lihat Status Pesanan</a>
     </div>
     <div class="card-body p-4">
         @if(session('success'))
@@ -65,7 +65,7 @@
             </div>
             <div class="text-md-end">
                 <div class="text-muted small">No. Telepon</div>
-                <div class="fw-semibold text-primary">{{ $pelanggan->no_telepon }}</div>
+                <div class="fw-semibold cw-text-dark">{{ $pelanggan->no_telepon }}</div>
             </div>
         </div>
 
@@ -122,7 +122,7 @@
             </div>
 
             <div class="mt-4 d-flex gap-2">
-                <button type="submit" class="btn btn-primary px-4">Buat Pesanan</button>
+                <button type="submit" class="btn cw-btn-primary px-4">Buat Pesanan</button>
                 <a href="{{ route('pelanggan.status') }}" class="btn btn-outline-secondary">Batal</a>
             </div>
         </form>
