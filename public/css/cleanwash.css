@@ -58,3 +58,59 @@ body { background: var(--cw-soft); font-family: 'Segoe UI', system-ui, sans-seri
     color: #0b2545 !important;
 }
 /* ===== AKHIR TEMA PELANGGAN ===== */
+
+/* ===== PERBAIKAN WARNA ADMIN CLEAN-WASH ===== */
+
+/* Header tabel */
+.table thead th,
+.table-light th {
+    background-color: #0b2545 !important;
+    color: #ffffff !important;
+    border-color: #25476b !important;
+}
+
+/* Tombol biru */
+.btn-primary,
+.btn-info,
+.btn-secondary {
+    background-color: #0b2545 !important;
+    border-color: #0b2545 !important;
+    color: #ffffff !important;
+}
+
+.btn-primary:hover,
+.btn-info:hover,
+.btn-secondary:hover {
+    background-color: #174a7e !important;
+    border-color: #174a7e !important;
+}
+
+/* Background halaman */
+body {
+    background-color: #eef4ff;
+}
+
+/* Card */
+.card {
+    border-color: #dce8f7;
+}
+
+/* Input */
+.form-control:focus,
+.form-select:focus {
+    border-color: #174a7e !important;
+    box-shadow: 0 0 0 0.2rem rgba(11, 37, 69, 0.15) !important;
+}
+
+/* Badge dan label biru */
+.bg-info,
+.bg-primary {
+    background-color: #0b2545 !important;
+    color: #ffffff !important;
+}
+
+/* Link */
+a {
+    color: #174a7e;
+}
+

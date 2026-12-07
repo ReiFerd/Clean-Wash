@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="id">
 <head>
     <meta charset="UTF-8">
@@ -53,5 +53,34 @@
     </form>
 
     <p class="mt-4 text-sm text-slate-600">Sudah punya akun? <a href="{{ route('login') }}" class="text-sky-600 hover:text-sky-700 font-medium hover:underline">Login</a></p>
+<style>
+    body {
+        background-color: #eef4ff;
+    }
+
+    input:focus, textarea:focus {
+        border-color: #174a7e !important;
+        --tw-ring-color: #174a7e !important;
+        outline: none;
+    }
+
+    button[type="submit"] {
+        background-color: #0b2545 !important;
+        transition: .2s ease;
+    }
+
+    button[type="submit"]:hover {
+        background-color: #174a7e !important;
+    }
+
+    a {
+        color: #174a7e;
+    }
+
+    a:hover {
+        color: #0b2545;
+    }
+</style>
 </body>
 </html>
+

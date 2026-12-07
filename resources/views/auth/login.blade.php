@@ -6,37 +6,63 @@
     <title>CleanWash Login</title>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body class="min-h-screen bg-[#edf2fa] flex flex-col items-center justify-center px-4 text-slate-800">
-    <h1 class="text-2xl font-bold text-[#0b2545] mb-4">CleanWash Login</h1>
+<body class="min-h-screen bg-[#eef4ff] flex flex-col items-center justify-center px-4 text-slate-800">
 
-    @if ($errors->any())
-        <div class="w-full max-w-sm mb-4 bg-red-50 border border-red-200 text-red-700 text-sm rounded-lg px-4 py-3">
-            <ul class="list-disc list-inside space-y-1">
-                @foreach ($errors->all() as $error)
-                    <li>{{ $error }}</li>
-                @endforeach
-            </ul>
-        </div>
-    @endif
+    <div class="w-full max-w-sm">
 
-    <form action="{{ route('login') }}" method="POST" class="w-full max-w-sm bg-white p-6 rounded-lg shadow-sm border border-slate-200 space-y-4">
-        @csrf
-
-        <div>
-            <label for="username" class="block text-sm font-medium text-slate-700 mb-1">Username:</label>
-            <input type="text" id="username" name="username" value="{{ old('username') }}" required autofocus class="w-full px-3 py-2 text-sm border border-slate-300 rounded-md focus:outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500">
+        <div class="text-center mb-6">
+            <h1 class="text-3xl font-bold text-[#0b2545]">CleanWash</h1>
+            <p class="text-sm text-slate-500 mt-2">Masuk ke akun Anda</p>
         </div>
 
-        <div>
-            <label for="password" class="block text-sm font-medium text-slate-700 mb-1">Password:</label>
-            <input type="password" id="password" name="password" required class="w-full px-3 py-2 text-sm border border-slate-300 rounded-md focus:outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500">
-        </div>
+        @if ($errors->any())
+            <div class="w-full mb-4 bg-red-50 border border-red-200 text-red-700 text-sm rounded-lg px-4 py-3">
+                <ul class="list-disc list-inside space-y-1">
+                    @foreach ($errors->all() as $error)
+                        <li>{{ $error }}</li>
+                    @endforeach
+                </ul>
+            </div>
+        @endif
 
-        <div class="pt-1">
-            <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white text-sm font-medium py-2.5 px-4 rounded-md transition">Login</button>
-        </div>
-    </form>
+        <form action="{{ route('login') }}" method="POST"
+            class="w-full bg-white p-7 rounded-2xl shadow-lg border border-[#dce6f3] space-y-5">
 
-    <p class="mt-4 text-sm text-slate-600">Belum punya akun? <a href="{{ route('register') }}" class="text-sky-600 hover:text-sky-700 font-medium hover:underline">Register</a></p>
+            @csrf
+
+            <div>
+                <label for="username" class="block text-sm font-semibold text-[#0b2545] mb-2">
+                    Username
+                </label>
+                <input type="text" id="username" name="username"
+                    value="{{ old('username') }}" required autofocus
+                    class="w-full px-4 py-3 text-sm border border-slate-300 rounded-lg focus:outline-none focus:border-[#0b2545] focus:ring-2 focus:ring-[#0b2545]/20 transition">
+            </div>
+
+            <div>
+                <label for="password" class="block text-sm font-semibold text-[#0b2545] mb-2">
+                    Password
+                </label>
+                <input type="password" id="password" name="password" required
+                    class="w-full px-4 py-3 text-sm border border-slate-300 rounded-lg focus:outline-none focus:border-[#0b2545] focus:ring-2 focus:ring-[#0b2545]/20 transition">
+            </div>
+
+            <div class="pt-2">
+                <button type="submit"
+                    class="w-full bg-[#0b2545] hover:bg-[#174a7e] text-white text-sm font-semibold py-3 px-4 rounded-lg transition duration-200 shadow-sm">
+                    Login
+                </button>
+            </div>
+        </form>
+
+        <p class="mt-6 text-sm text-center text-slate-600">
+            Belum punya akun?
+            <a href="{{ route('register') }}"
+                class="text-[#0b2545] hover:text-[#174a7e] font-semibold hover:underline">
+                Register
+            </a>
+        </p>
+
+    </div>
 </body>
 </html>

@@ -1,13 +1,13 @@
-@extends('layout.app')
+﻿@extends('layout.app')
 
 @section('title', 'Data Pelanggan - CleanWash')
 
 @section('content')
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
-<div class="container py-4">
+<div class="container py-4 cw-admin">
     <div class="card shadow-sm">
-        <div class="card-header bg-white d-flex justify-content-between align-items-center">
+        <div class="card-header cw-header d-flex justify-content-between align-items-center">
             <h5 class="mb-0 fw-bold">Data Pelanggan - CleanWash</h5>
         </div>
         <div class="card-body">
@@ -35,7 +35,7 @@
 
             <div class="table-responsive">
                 <table class="table table-bordered table-hover align-middle">
-                    <thead class="table-light">
+                    <thead class="cw-table-head">
                         <tr>
                             <th>No</th>
                             <th>Nama Pelanggan</th>
@@ -86,4 +86,66 @@
         });
     });
 </script>
+
+<style>
+    .cw-admin {
+        background: #eef4ff;
+        border-radius: 14px;
+    }
+
+    .cw-admin .card {
+        border: 1px solid #dce8f7;
+        border-radius: 14px;
+        overflow: hidden;
+    }
+
+    .cw-admin .cw-header {
+        background: #0b2545 !important;
+        color: white !important;
+        padding: 18px 22px;
+    }
+
+    .cw-admin .card-body {
+        padding: 24px;
+    }
+
+    .cw-admin .cw-table-head th {
+        background: #0b2545 !important;
+        color: white !important;
+        white-space: nowrap;
+    }
+
+    .cw-admin .table tbody tr:hover {
+        background: #eef4ff;
+    }
+
+    .cw-admin .btn-secondary,
+    .cw-admin .btn-info,
+    .cw-admin .btn-warning {
+        background: #174a7e !important;
+        border-color: #174a7e !important;
+        color: white !important;
+    }
+
+    .cw-admin .btn-secondary:hover,
+    .cw-admin .btn-info:hover,
+    .cw-admin .btn-warning:hover {
+        background: #0b2545 !important;
+        border-color: #0b2545 !important;
+    }
+
+    .cw-admin .btn-outline-danger {
+        border-color: #174a7e;
+        color: #174a7e;
+    }
+
+    .cw-admin .form-control:focus {
+        border-color: #174a7e;
+        box-shadow: 0 0 0 0.2rem rgba(23, 74, 126, .15);
+    }
+
+    .cw-admin .table {
+        border-color: #dce8f7;
+    }
+</style>
 @endsection
